@@ -37,7 +37,32 @@ body {
     
     background-color: #1F2937;
     margin: 0;
-    padding: 8px 24px;
+    padding: 24px 24px;
     color:#F9FAF8;
 
+    display: flex;
+    flex: 1;
+    gap: 24px;
 }
+
+    .left-text {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+    }
+
+    .main-button {
+        background-color: #3882F6;
+        border-style: none;
+        border-radius: 20%;
+        display: flex;
+        flex-grow: 0;
+    }
+
+    .image-placeholder {
+        background-color: darkgray;
+        flex:1;
+        padding: 24px;
+       text-align: center;
+       align-content:center;
+    }
