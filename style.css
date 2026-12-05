@@ -1,7 +1,7 @@
 
 body {
     box-sizing: border-box;
-    font-family:'Roboto', Helvetica, sans-serif;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     margin: 0;
     padding: 0;
 }
@@ -9,10 +9,10 @@ body {
 
 
 .header {
-    background-color: #2d3a47;
+    background-color: #f7C8D3;
     margin: 0;
     padding: 8px 200px;
-    color:#fff7e6;
+    color:#2d3a47;
 
     display: flex;
     justify-content: space-between;
@@ -89,7 +89,7 @@ body {
         
     }
 
-    .image-placeholder {
+    .propaganda.cat {
         background-color: darkgray;
         flex: 1;
         padding: 24px;
@@ -113,7 +113,7 @@ body {
 }
 
 .checker-divider-pink {
-    background-color: #f7C8D3;
+    background-color: #fff7e6;
     display: flex;
     flex-direction: row;
     justify-content: space-between;
@@ -122,7 +122,7 @@ body {
 }
 
 .pink {
-    background-color: #fff7e6;
+    background-color: #f7C8D3;
     height: 25px;
     width: 25px;
     display: flex;
@@ -142,12 +142,12 @@ body {
 
 .information-section {
  margin: 0;
-    padding: 50px 200px;
+    padding: 100px 200px;
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 20px;
-    background-color: #fff7e6;
+    background-color: #f7C8D3;
 }
 
 .information-header {
@@ -192,7 +192,7 @@ font-size: 18px;
 /* QUOTE SECTION STYLING STARTS HERE */
 
 .quote-section {
-background-color: #f7C8D3;
+background-color: #fff7e6;
 padding: 100px 200px;
 display: flex;
 flex-direction: column;
@@ -202,7 +202,7 @@ justify-content: center;
 }
 
 .quote {
-    font-size: 36px;
+    font-size: 24px;
     color: #1F2937;
     font-weight: 300;
     font-style: italic;
@@ -215,6 +215,7 @@ justify-content: center;
     font-weight: 900;
     align-self: end;
     padding: 0 200px;
+    color:#2d3a47;
 }
 
 /* CTA SECTION STARTS HERE */
